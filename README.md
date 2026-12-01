@@ -16,8 +16,8 @@ Node.js ve Express.js ile geliştirilmiştir. Veriler `tasks.json` dosyasında s
 
 ```bash
 # 1. Repoyu klonla
-git clone <repo-url>
-cd taskflow
+git clone https://github.com/hsemihaktas/SoftwarePersonaBackend.git
+cd SoftwarePersonaBackend
 
 # 2. Bağımlılıkları kur
 npm install
