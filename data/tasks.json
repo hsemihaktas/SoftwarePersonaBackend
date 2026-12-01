@@ -1,0 +1,122 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4abc-8def-111111111111",
+    "title": "Login API Endpoint'i Geliştir",
+    "description": "Kullanıcı girişi için JWT tabanlı kimlik doğrulama endpoint'i yazılacak.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "updatedAt": "2026-11-05T14:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4abc-8def-222222222222",
+    "title": "Veritabanı Bağlantısını Kur",
+    "description": "PostgreSQL bağlantı konfigürasyonu yapılandırılacak.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "Mehmet",
+    "createdAt": "2026-11-02T10:00:00.000Z",
+    "updatedAt": "2026-11-06T11:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4abc-8def-333333333333",
+    "title": "Kullanıcı Profil Sayfası",
+    "description": "Kullanıcıların profil bilgilerini görüntüleyebileceği sayfa tasarlanacak.",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-03T08:30:00.000Z",
+    "updatedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0004-4abc-8def-444444444444",
+    "title": "Backend Unit Testleri Yaz",
+    "description": "Tüm API endpoint'leri için birim testleri yazılacak.",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "Mehmet",
+    "createdAt": "2026-11-04T11:00:00.000Z",
+    "updatedAt": "2026-11-11T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0005-4abc-8def-555555555555",
+    "title": "Ana Sayfa Tasarımını Güncelle",
+    "description": "Ana sayfa yeni marka kimliğine göre yeniden tasarlanacak.",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Ayşe",
+    "createdAt": "2026-11-05T13:00:00.000Z",
+    "updatedAt": "2026-11-05T13:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0006-4abc-8def-666666666666",
+    "title": "Bildirim Sistemi Entegrasyonu",
+    "description": "E-posta ve anlık bildirimler için bildirim servisi entegre edilecek.",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "Ayşe",
+    "createdAt": "2026-11-06T09:00:00.000Z",
+    "updatedAt": "2026-11-06T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0007-4abc-8def-777777777777",
+    "title": "Güvenlik Açıklarını Kapat",
+    "description": "SQL injection ve XSS açıklarına karşı gerekli önlemler alınacak.",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-07T10:00:00.000Z",
+    "updatedAt": "2026-11-07T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0008-4abc-8def-888888888888",
+    "title": "API Dokümantasyonu Hazırla",
+    "description": "Tüm endpoint'ler için Swagger dokümantasyonu oluşturulacak.",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Mehmet",
+    "createdAt": "2026-11-08T14:00:00.000Z",
+    "updatedAt": "2026-11-08T14:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0009-4abc-8def-999999999999",
+    "title": "Backend Performans Optimizasyonu",
+    "description": "Yavaş çalışan sorguların tespit edilerek optimize edilmesi sağlanacak.",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Ayşe",
+    "createdAt": "2026-11-09T08:00:00.000Z",
+    "updatedAt": "2026-11-11T16:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0010-4abc-8def-000000000000",
+    "title": "Mobil Uyumluluk Testleri",
+    "description": "Uygulama farklı mobil cihaz ve ekran boyutlarında test edilecek.",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-10T11:00:00.000Z",
+    "updatedAt": "2026-11-10T11:00:00.000Z"
+  },
+  {
+    "id": "f4029c6b-65f1-461b-98ad-a941de7e1c1d",
+    "title": "Utils test",
+    "description": "dosya.js test",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Test",
+    "createdAt": "2026-11-13T17:59:00.113Z",
+    "updatedAt": "2026-11-13T17:59:00.114Z"
+  },
+  {
+    "id": "6bd61f04-4081-43ff-b1a2-0c11e1b1d652",
+    "title": "Utils test",
+    "description": "dosya.js test",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-13T18:00:28.489Z",
+    "updatedAt": "2026-11-13T18:00:28.492Z"
+  }
+]
