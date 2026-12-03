@@ -186,16 +186,26 @@ taskflow/
 │   ├── middleware/
 │   │   ├── logger.js            Ana Görev — istek loglama
 │   │   └── validate.js          İsteğe Bağlı 2 — veri doğrulama
-│   └── data/
-│       └── tasks.json           Veri saklama
+│   └── utils/
+│       └── dosya.js             JSON dosya okuma/yazma yardımcısı
+├── data/
+│   └── tasks.json               Veri saklama
 ├── logs/
 │   └── requests.log             Log dosyası
 ├── docs/
-│   └── proje-tanitim.pdf        Tasarım dokümanı
+│   ├── proje-tanitim.pdf        Proje tanıtım dokümanı
+│   └── screenshots/             Postman test ekran görüntüleri (SS-01 – SS-17)
 ├── app.js
 ├── server.js
 └── package.json
 ```
+
+---
+
+## Dokümantasyon ve Postman Testleri
+
+- **Proje Tanıtım Dokümanı:** [docs/proje-tanitim.pdf](docs/proje-tanitim.pdf)
+- **Postman Test Ekran Görüntüleri:** [docs/screenshots/](docs/screenshots/) (`SS-01`–`SS-05` temel CRUD, `SS-06`–`SS-11` filtreleme/arama/sayfalama/sıralama, `SS-12`–`SS-14` validation & `404`, `SS-15`–`SS-17` raporlama)
 
 ---
 
@@ -204,5 +214,5 @@ taskflow/
 | Paket      | Versiyon | Açıklama             |
 | ---------- | -------- | -------------------- |
 | Node.js    | v18+     | Çalışma ortamı       |
-| Express.js | 4.x      | Web framework        |
-| uuid       | 11.x     | Benzersiz ID üretimi |
+| Express.js | 5.x      | Web framework        |
+| uuid       | 14.x     | Benzersiz ID üretimi |

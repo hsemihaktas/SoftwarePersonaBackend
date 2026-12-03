@@ -118,5 +118,15 @@
     "assignee": "Ahmet",
     "createdAt": "2026-11-13T18:00:28.489Z",
     "updatedAt": "2026-11-13T18:00:28.492Z"
+  },
+  {
+    "id": "52681817-49f4-4002-aacb-bda1e6a4db9f",
+    "title": "Postman Test Görevi",
+    "description": "CRUD endpoint doğrulaması için oluşturulan örnek görev.",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Semih",
+    "createdAt": "2026-12-03T16:43:56.912Z",
+    "updatedAt": "2026-12-03T16:43:56.912Z"
   }
 ]
